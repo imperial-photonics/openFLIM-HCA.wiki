@@ -1,13 +1,13 @@
-[OpenHCA-FLIM &#x03BC;Manager Plugin: ](https://github.com/dougkelly88/uManagerPlugins/wiki/0-Home) Software reference
+[OpenHCA-FLIM &#x03BC;Manager Plugin: ](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/0-Home) Software reference
 
 ### For users
 
-* [Getting started](https://github.com/dougkelly88/uManagerPlugins/wiki/1.1-Software-reference:-getting-started)
-* [Instrument control panels: the FLIM panel](https://github.com/dougkelly88/uManagerPlugins/wiki/1.2-Software-reference:-the-FLIM-panel)
-* [Instrument control panels: the light path panel](https://github.com/dougkelly88/uManagerPlugins/wiki/1.4-Software-reference:-the-light-path-panel)
-* [Instrument control panels: the XYZ panel](https://github.com/dougkelly88/uManagerPlugins/wiki/1.3-Software-reference:-the-XYZ-panel)
+* [Getting started](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1.1-Software-reference:-getting-started)
+* [Instrument control panels: the FLIM panel](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1.2-Software-reference:-the-FLIM-panel)
+* [Instrument control panels: the light path panel](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1.4-Software-reference:-the-light-path-panel)
+* [Instrument control panels: the XYZ panel](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1.3-Software-reference:-the-XYZ-panel)
 * Instrument control panels: the camera panel (?)
-* [The sequenced acquisition panel](https://github.com/dougkelly88/uManagerPlugins/wiki/1.5-The-sequenced-acquisition-panel)
+* [The sequenced acquisition panel](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1.5-The-sequenced-acquisition-panel)
 
 
 ### For developers

@@ -15,4 +15,4 @@ This wiki is intended to be the main source of documentation both for **users** 
 
 ***
 
-![logo](https://github.com/imperial-photonics/OpenFLIM-HCA/blob/master/FLIMPlateReaderGUI/src/com/github/dougkelly88/FLIMPlateReaderGUI/Resources/HCAFLIM.png)
+![logo](https://github.com/imperial-photonics/OpenFLIM-HCA/blob/master/src/com/github/dougkelly88/FLIMPlateReaderGUI/Resources/HCAFLIM.png)

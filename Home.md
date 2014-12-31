@@ -6,13 +6,13 @@ This wiki is intended to be the main source of documentation both for **users** 
 
 ***
 
-* [Getting started](https://github.com/dougkelly88/uManagerPlugins/wiki/1.1-Software-reference:-getting-started)
-* [Software reference](https://github.com/dougkelly88/uManagerPlugins/wiki/1-Software-reference)
-* [Hardware reference](https://github.com/dougkelly88/uManagerPlugins/wiki/2-Hardware-reference)
+* [Getting started](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1.1-Software-reference:-getting-started)
+* [Software reference](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1-Software-reference)
+* [Hardware reference](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/2-Hardware-reference)
 * Experiment guide
-* [About FLIM-HCA](https://github.com/dougkelly88/uManagerPlugins/wiki/3-About-OpenHCA-FLIM)
-* [Links](https://github.com/dougkelly88/uManagerPlugins/wiki/4-Links)
+* [About FLIM-HCA](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/3-About-OpenHCA-FLIM)
+* [Links](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/4-Links)
 
 ***
 
-![logo](https://github.com/dougkelly88/uManagerPlugins/blob/master/FLIMPlateReaderGUI/src/com/github/dougkelly88/FLIMPlateReaderGUI/Resources/HCAFLIM.png)
+![logo](https://github.com/imperial-photonics/OpenFLIM-HCA/blob/master/FLIMPlateReaderGUI/src/com/github/dougkelly88/FLIMPlateReaderGUI/Resources/HCAFLIM.png)

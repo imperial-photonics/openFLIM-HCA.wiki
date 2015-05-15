@@ -7,7 +7,7 @@
 * [Instrument control panels: the light path panel](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1.4-The-light-path-panel)
 * [Instrument control panels: the XYZ panel](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1.3-The-XYZ-panel)
 * [Instrument control panels: the ProSettings panel](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1.6-The-sequenced-acquisition-panel)
-* [Sequencing control: the sequenced acquisition panel](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1.5-The-sequenced-acquisition-panel)
+* [Software control: the sequenced acquisition panel](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1.5-The-sequenced-acquisition-panel)
 
 
 

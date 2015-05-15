@@ -2,5 +2,5 @@
 
 * Diagrams
 * Parts lists
-* Manuals?
-* Links
+
+in progress.......

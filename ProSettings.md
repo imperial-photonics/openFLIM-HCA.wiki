@@ -1,1 +1,0 @@
-[OpenFLIM-HCA &#x03BC;Manager Plugin: ](https://github.com/dougkelly88/uManagerPlugins/wiki/0-Home) [Software reference: ](https://github.com/dougkelly88/uManagerPlugins/wiki/1-Software-reference) The ProSetting Panel

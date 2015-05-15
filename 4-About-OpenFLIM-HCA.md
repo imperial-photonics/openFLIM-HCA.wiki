@@ -35,5 +35,5 @@ Kelly et al., “An automated multiwell plate reading FLIM microscope for live c
 
 ## Contact
 
-_my details?_
+openFLIM@imperial.ac.uk
 

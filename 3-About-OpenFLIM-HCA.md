@@ -7,14 +7,15 @@ The HCA-FLIM hardware described here has been developed in the Photonics group a
 * Dr. James McGinty
 * Dr. Sunil Kumar
 * Dr. Dominic Alibhai
-* [Douglas Kelly](http://uk.linkedin.com/pub/doug-kelly/36/a87/794)
+* [Dr. Douglas Kelly](http://uk.linkedin.com/pub/doug-kelly/36/a87/794)
 * Hugh Sparks
+* Frederik Görlitz
 
 ## Software
 
 Previous versions of HCA-FLIM acquisition control software have been developed in LabVIEW. The OpenHCA-FLIM &#x03BC;Manager plugin has been developed in the Photonics group at Imperial College London by:
-* [Douglas Kelly](http://uk.linkedin.com/pub/doug-kelly/36/a87/794)
-* Frederik G&#x00F6;rlitz
+* [Dr. Douglas Kelly](http://uk.linkedin.com/pub/doug-kelly/36/a87/794)
+* Frederik Görlitz
 
 ## Related reading
 

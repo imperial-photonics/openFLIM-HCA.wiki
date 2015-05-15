@@ -6,7 +6,7 @@ This wiki is intended to be the main source of documentation both for **users** 
 
 ***
 
-* [Getting started](https://github.com/dougkelly88/uManagerPlugins/wiki/1.1-Software-reference:-getting-started)
+* [Getting started](https://github.com/imperial-photonics/uManagerPlugins/wiki/1.1-Software-reference:-getting-started)
 * [Software reference](https://github.com/dougkelly88/uManagerPlugins/wiki/1-Software-reference)
 * [Hardware reference](https://github.com/dougkelly88/uManagerPlugins/wiki/2-Hardware-reference)
 * Experiment guide

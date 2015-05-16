@@ -6,7 +6,7 @@ This wiki is intended to be the main source of documentation both for **users** 
 
 ***
 
-* [Getting started](https://github.com/imperial-photonics/openFLIM-HCA/wiki/1.1-Software-reference:-getting-started)
+* [Getting started](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1.1-Software-reference:-getting-started)
 * [Software reference](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/1-Software-reference)
 * [Hardware reference](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/2-Hardware-reference)
 * [Experiment guide](https://github.com/imperial-photonics/OpenFLIM-HCA/wiki/3-Experiment-Guide)

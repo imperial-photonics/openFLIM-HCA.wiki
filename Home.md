@@ -1,6 +1,6 @@
 # openFLIM-HCA &#x03BC;Manager Plugin
 
-Welcome to the wiki for the OpenFLIM-HCA plugin for [&#x03BC;Manager](https://www.micro-manager.org/). This is an open-source project that aims to allow experimenters to conduct their own HCA-FLIM studies. 
+Welcome to the wiki for the openFLIM-HCA plugin for [&#x03BC;Manager](https://www.micro-manager.org/). This is an open-source project that aims to allow experimenters to conduct their own HCA-FLIM studies. 
 
 This wiki is intended to be the main source of documentation both for **users** with access to an FLIM HCA platform, and for **developers** keen to implement their own FLIM HCA solutions. 
 

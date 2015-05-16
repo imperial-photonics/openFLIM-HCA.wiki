@@ -1,4 +1,4 @@
-[OpenFLIM-HCA &#x03BC;Manager Plugin: ](https://github.com/dougkelly88/uManagerPlugins/wiki/0-Home) Links
+[openFLIM-HCA &#x03BC;Manager Plugin: ](https://github.com/dougkelly88/uManagerPlugins/wiki/0-Home) Links
 
 Further links may be found on relevant pages of this wiki. 
 

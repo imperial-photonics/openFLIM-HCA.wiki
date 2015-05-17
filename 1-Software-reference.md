@@ -1,4 +1,4 @@
-[openHCA-FLIM &#x03BC;Manager Plugin: ](https://github.com/imperial-photonics/openFLIM-HCA/wiki/0-Home) Software reference
+[openHCA-FLIM &#x03BC;Manager Plugin: ](https://github.com/imperial-photonics/openFLIM-HCA/wiki) Software reference
 
 ### For users
 

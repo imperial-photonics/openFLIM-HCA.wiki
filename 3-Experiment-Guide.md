@@ -1,16 +1,11 @@
 [openHCA-FLIM &#x03BC;Manager Plugin: ](https://github.com/imperial-photonics/openFLIM-HCA/wiki/Home) Experiment Guide
 
-
-
-Time Gated FLIM Checklist
-====================================
-
 Setting up imaging
 ------------------------------------
 1. Set HRI gain
     * **Maximise gain** on HRI to reduce excess noise
          * Use ND filters such that you get **2-3 digital counts per photon**. 
-         * Characterise the HRI with a known flux (see Doug’s thesis)  
+           
       
 2. Choose **gating strategy**
     * Choose ~7 gates, more when sample lifetime is poorly characterised
@@ -34,7 +29,7 @@ Before imaging
 1. Check **calibration files**
     * **Library IRF** for this HRI with chosen gate width and gain and relay magnification
     * **Delay box calibration** at the repetition rate of the laser
-    * **Plate definition file** (XPLT)?
+    * **Plate definition file**
 
 2. Check **HRI triggering**
     * Using oscilloscope, should be stable pulse to pulse

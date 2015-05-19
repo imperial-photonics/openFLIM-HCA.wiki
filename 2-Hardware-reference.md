@@ -1,7 +1,7 @@
 [openHCA-FLIM &#x03BC;Manager Plugin: ](https://github.com/imperial-photonics/openFLIM-HCA/wiki/Home) Hardware reference
 
 ## Diagrams
-in progress.......
+![Setup](https://github.com/imperial-photonics/openFLIM-HCA/blob/master/wiki%20files/SetupGraph.png)
 
 ## Parts lists
 

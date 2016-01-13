@@ -4,6 +4,8 @@
 
 FLIM experiments are sophisticated. For a successful FLIM measurement it is important to follow this guide step for step.
 
+1. make sure the correct [Calibration file](https://github.com/imperial-photonics/openFLIM-HCA/wiki/3.1-Hardware-Check) is loaded
+
 1. make a [Hardware Check](https://github.com/imperial-photonics/openFLIM-HCA/wiki/3.1-Hardware-Check)
 
 2. take a [Scattered IRF](https://github.com/imperial-photonics/openFLIM-HCA/wiki/3.2-Scattered-IRF) image

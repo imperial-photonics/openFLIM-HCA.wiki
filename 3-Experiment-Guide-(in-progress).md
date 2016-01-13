@@ -11,3 +11,7 @@ FLIM experiments are sophisticated. For a successful FLIM measurement it is impo
 3. sdkgeslrj
 
 4. sdfgljdfspmg
+
+5.
+
+6. take [Camera Background](https://github.com/imperial-photonics/openFLIM-HCA/wiki/) image

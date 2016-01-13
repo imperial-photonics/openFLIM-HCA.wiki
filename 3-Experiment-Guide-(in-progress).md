@@ -4,7 +4,7 @@
 
 FLIM experiments are sophisticated. For a successful FLIM measurement it is important to follow this guide step for step.
 
-1. make sure the correct [Calibration file](https://github.com/imperial-photonics/openFLIM-HCA/wiki/1.8-Calibration-file), corresponding to the laser and delay box, is loaded
+1. make sure the correct [Calibration file](https://github.com/imperial-photonics/openFLIM-HCA/wiki/1.1-Getting-started), corresponding to the laser and delay box, is loaded
 
 1. make a [Hardware Check](https://github.com/imperial-photonics/openFLIM-HCA/wiki/3.1-Hardware-Check)
 
